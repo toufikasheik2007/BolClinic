@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BolClinic | Voice-First Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span class="logo-icon">✚</span>
+        <span>BolClinic</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#doctors">Find Doctors</a>
+        <a href="#booking">My Bookings</a>
+    </nav>
+
+    <div class="language-area">
+        <label for="language">Language</label>
+        <select id="language">
+            <option value="en-IN">English</option>
+            <option value="hi-IN">हिन्दी</option>
+            <option value="te-IN">తెలుగు</option>
+        </select>
+    </div>
+</header>
+
+<main id="home">
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="tag">YOUR HEALTH, YOUR LANGUAGE</span>
+
+            <h1>Healthcare booking<br>
+                made simple with <span>your voice.</span>
+            </h1>
+
+            <p>
+                Find doctors, check appointment slots and book
+                your clinic visit simply by speaking.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#voice" class="primary-button">
+                    Try Voice Booking
+                </a>
+                <a href="#doctors" class="secondary-button">
+                    Explore Doctors
+                </a>
+            </div>
+
+            <div class="trust-text">
+                English • हिंदी • తెలుగు
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="doctor-icon">🩺</div>
+            <h3>Your health matters</h3>
+            <p>Book appointments without complicated forms.</p>
+            <div class="status">
+                <span class="status-dot"></span>
+                Voice assistant ready
+            </div>
+        </div>
+    </section>
+
+    <section class="voice-section" id="voice">
+
+        <div class="section-heading">
+            <span class="tag">VOICE ASSISTANT</span>
+            <h2>Just speak. We'll help you book.</h2>
+            <p>Tell us what kind of doctor you need.</p>
+        </div>
+
+        <div class="voice-card">
+
+            <div class="mic-circle">
+                <span>🎙️</span>
+            </div>
+
+            <h3>How can we help you today?</h3>
+
+            <p id="voiceStatus">
+                Your voice assistant is ready.
+            </p>
+
+            <button id="micButton" class="mic-button" type="button">
+                🎤 Start Speaking
+            </button>
+
+            <p class="language-note">
+                Speak in English, Hindi or Telugu.
+            </p>
+
+            <div class="divider">
+                <span>OR TYPE YOUR REQUEST</span>
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="requestInput"
+                    placeholder="Example: Book a doctor tomorrow after 5 PM"
+                >
+                <button id="searchButton" type="button">
+                    Search
+                </button>
+            </div>
+
+            <div class="transcript">
+                <strong>Recognized request:</strong>
+                <p id="transcriptText">
+                    Your request will appear here.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="doctors-section" id="doctors">
+
+        <div class="section-heading">
+            <span class="tag">OUR SPECIALISTS</span>
+            <h2>Find the right doctor</h2>
+            <p>Explore our sample clinic specialists.</p>
+        </div>
+
+        <div class="doctor-grid">
+
+            <article class="doctor-card">
+                <div class="doctor-avatar">👨‍⚕️</div>
+                <span class="availability">Available</span>
+                <h3>Dr. Rahul Sharma</h3>
+                <p>General Physician</p>
+                <div class="doctor-info">
+                    <span>⭐ 4.8</span>
+                    <span>₹400 / visit</span>
+                </div>
+                <button class="book-button" data-doctor="Dr. Rahul Sharma">
+                    Book Appointment
+                </button>
+            </article>
+
+            <article class="doctor-card">
+                <div class="doctor-avatar">👩‍⚕️</div>
+                <span class="availability">Available</span>
+                <h3>Dr. Priya Reddy</h3>
+                <p>Dermatologist</p>
+                <div class="doctor-info">
+                    <span>⭐ 4.9</span>
+                    <span>₹500 / visit</span>
+                </div>
+                <button class="book-button" data-doctor="Dr. Priya Reddy">
+                    Book Appointment
+                </button>
+            </article>
+
+            <article class="doctor-card">
+                <div class="doctor-avatar">👨‍⚕️</div>
+                <span class="availability">Available</span>
+                <h3>Dr. Arjun Kumar</h3>
+                <p>Cardiologist</p>
+                <div class="doctor-info">
+                    <span>⭐ 4.7</span>
+                    <span>₹600 / visit</span>
+                </div>
+                <button class="book-button" data-doctor="Dr. Arjun Kumar">
+                    Book Appointment
+                </button>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+
+        <div class="section-heading">
+            <span class="tag">APPOINTMENTS</span>
+            <h2>Your booking details</h2>
+            <p>Your confirmed appointments will appear here.</p>
+        </div>
+
+        <div id="bookingList" class="booking-list">
+            <div class="empty-booking">
+                <span>📅</span>
+                <h3>No appointments yet</h3>
+                <p>Your bookings will appear here after confirmation.</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <div class="logo">
+        <span class="logo-icon">✚</span>
+        BolClinic
+    </div>
+    <p>Healthcare access made easier through voice.</p>
+    <p class="disclaimer">
+        Student prototype. Doctor details and appointment slots are
+        illustrative, not real medical booking services.
+    </p>
+    <p>© 2026 BolClinic. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
